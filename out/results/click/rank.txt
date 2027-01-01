@@ -1,0 +1,16 @@
+Ranked 14 files for 'a soft clean single mechanical click'. Best: ad644b44-bcda-4cf6-af5a-de6d854fe33b.wav (z +3.4, strong), ab2ea741-b9c6-40b7-a3f2-42dbd925dc82.wav (z +2.4, weak), 429995b2-de41-4f90-b175-2f1c272fa888.wav (z +2.1, weak). 1 strong, 0 plausible, 4 weak match(es).
+
+  1. z  +3.4  strong    cos 0.385  ad644b44-bcda-4cf6-af5a-de6d854fe33b.wav  (sounds most like a wooden block hit (z +3.8))
+  2. z  +2.4  weak      cos 0.248  ab2ea741-b9c6-40b7-a3f2-42dbd925dc82.wav  (sounds most like a wooden block hit (z +3.5))
+  3. z  +2.1  weak      cos 0.292  429995b2-de41-4f90-b175-2f1c272fa888.wav  (sounds most like an enter key press (z +3.1))
+  4. z  +2.1  weak      cos 0.284  641e51ef-a907-43cd-ad15-c38ebc58e38b.wav  (sounds most like an enter key press (z +2.8))
+  5. z  +2.0  weak      cos 0.213  ea9dc47e-7f07-45dd-8aa6-8c9e25609251.wav  (sounds most like an error buzz (z +3.0))
+  6. z  +1.7  no match  cos 0.147  aa763a9d-65bd-4f53-b1ad-a38a4dc1e475.wav  (sounds most like a digital glitch (z +2.6))
+  7. z  +1.6  no match  cos 0.174  e41f1ea7-c321-4a1c-a7cf-48d7304e6016.wav  (sounds most like a kalimba note (z +2.9))
+  8. z  +1.6  no match  cos 0.262  958ba23f-e98c-43da-b5b2-4603b1e6375c.wav  (sounds most like an enter key press (z +3.1))
+  9. z  +1.3  no match  cos 0.214  38c4a703-ba3a-4399-a0e4-788e8b262838.wav  (sounds most like an old typewriter (z +3.1))
+ 10. z  +1.3  no match  cos 0.173  d3ab488b-dee1-4c40-89ab-67837664b616.wav  (sounds most like a mouth pop (z +3.8))
+ 11. z  +1.1  no match  cos 0.127  b546b7f0-093a-4fbe-a4d6-41da3cc31a4f.wav  (sounds most like a success chime (z +3.5))
+ 12. z  +1.0  no match  cos 0.160  e013930c-8fd3-4427-9e29-ad7effe638d6.wav  (sounds most like a punchy impact hit (z +3.1))
+ 13. z  +0.9  no match  cos 0.177  2b25320f-4c14-4792-995b-bb8f5bfbee5c.wav  (sounds most like a pen click (z +3.0))
+ 14. z  +0.4  no match  cos 0.043  df3d7668-23b0-4dc1-92cd-f26bb1800a89.wav  (sounds most like a record scratch (z +2.8))

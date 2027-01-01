@@ -1,0 +1,16 @@
+Ranked 14 files for 'a smooth deep whoosh transition'. Best: 2c52e6df-7d04-40ab-b44a-86ff57be124d.wav (z +4.9, strong), 89e35018-588d-48f8-89bd-956d7af8ca3b.wav (z +4.9, strong), cb134a30-5cd3-4c0a-bff5-967b2ccaa955.wav (z +4.7, strong). 11 strong, 2 plausible, 1 weak match(es). In a held-out test 'strong' was right 98% of the time, 61% when a close variant (a mouth pop for a cork pop) counts as wrong.
+
+  1. z  +4.9  strong    cos 0.462  2c52e6df-7d04-40ab-b44a-86ff57be124d.wav  (sounds most like a fast whoosh (z +4.0))
+  2. z  +4.9  strong    cos 0.475  89e35018-588d-48f8-89bd-956d7af8ca3b.wav  (sounds most like a fast whoosh (z +4.0))
+  3. z  +4.7  strong    cos 0.459  cb134a30-5cd3-4c0a-bff5-967b2ccaa955.wav  (sounds most like a fast whoosh (z +5.1))
+  4. z  +4.6  strong    cos 0.445  665a9616-535e-42f4-b10e-013d1ec05124.wav  (sounds most like a deep cinematic whoosh (z +3.7))
+  5. z  +4.5  strong    cos 0.390  f54a51ca-68d1-49f9-8eca-acd32b2b7158.wav  (sounds most like a fast whoosh (z +4.4))
+  6. z  +4.3  strong    cos 0.423  eab8a6e2-0ac8-4615-9e0d-ebde30523783.wav  (sounds most like a fast whoosh (z +4.6))
+  7. z  +4.1  strong    cos 0.374  bf5f3ccf-e1f9-479f-aa86-aa0845f01979.wav  (sounds most like a fast whoosh (z +3.6))
+  8. z  +3.8  strong    cos 0.339  210a2965-2408-40d4-a1fc-97caed05f251.wav  (sounds most like a deep cinematic whoosh (z +3.8))
+  9. z  +3.4  strong    cos 0.362  4fa53bb3-1f12-45e2-8706-20f0337dff8e.wav  (sounds most like a deep cinematic whoosh (z +3.4))
+ 10. z  +3.3  strong    cos 0.225  34ba7605-bc18-4609-909c-87e4dc25bba9.wav  (sounds most like a fast whoosh (z +4.7))
+ 11. z  +3.3  strong    cos 0.224  26ab3948-732f-4ca7-802b-130617ed4fd0.wav  (sounds most like a fast whoosh (z +4.5))
+ 12. z  +2.8  plausible cos 0.287  c73b5b97-a75c-4925-bf6d-6d067cd5fe5e.wav  (sounds most like a cinematic hit with a long tail (z +3.2))
+ 13. z  +2.5  plausible cos 0.211  82004786-4d34-42d7-9789-956c149e1557.wav  (sounds most like a stick swung fast through the air (z +3.8))
+ 14. z  +2.2  weak      cos 0.245  d076fc8e-df2e-41d8-88ad-e7b94abc2135.wav  (sounds most like a stick swung fast through the air (z +4.9))

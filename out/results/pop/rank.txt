@@ -1,0 +1,16 @@
+Ranked 14 files for 'a soft mouth pop'. Best: 2ca2ac61-9ab4-4189-92d9-a369776ccfd9.wav (z +4.0, strong), 6648e388-233f-44b7-9695-9f0b8ab3a588.wav (z +3.4, strong), 784e2334-bc3b-4a35-9c27-36906e632560.wav (z +3.4, strong). 10 strong, 1 plausible, 1 weak match(es). In a held-out test 'strong' was right 98% of the time, 61% when a close variant (a mouth pop for a cork pop) counts as wrong.
+
+  1. z  +4.0  strong    cos 0.507  2ca2ac61-9ab4-4189-92d9-a369776ccfd9.wav  (sounds most like a mouth pop (z +3.8))
+  2. z  +3.4  strong    cos 0.363  6648e388-233f-44b7-9695-9f0b8ab3a588.wav  (sounds most like a mouth pop (z +4.3))
+  3. z  +3.4  strong    cos 0.416  784e2334-bc3b-4a35-9c27-36906e632560.wav  (sounds most like a bubble pop (z +4.2))
+  4. z  +3.3  strong    cos 0.416  09a3e2f4-e474-4ec3-8118-121a2880863f.wav  (sounds most like a mouth pop (z +3.8))
+  5. z  +3.2  strong    cos 0.375  63d3d3a4-9ce8-41c2-ad4f-a34ccc6092c3.wav  (sounds most like a cork pop (z +4.1))
+  6. z  +3.2  strong    cos 0.393  1650f4fb-4a33-41fe-b53b-01cd4e92bf84.wav  (sounds most like a mouth pop (z +3.9))
+  7. z  +3.1  strong    cos 0.373  6ff2d0e8-8713-4190-931c-6e66b3daa6eb.wav  (sounds most like a bubble pop (z +3.9))
+  8. z  +3.1  strong    cos 0.358  af22b838-55e0-4955-99a8-8d9fcf1b29da.wav  (sounds most like a mouth pop (z +3.9))
+  9. z  +3.0  strong    cos 0.328  b71550f1-8928-4f56-b02b-cf6f611cabb7.wav  (sounds most like a mouth pop (z +4.2))
+ 10. z  +3.0  strong    cos 0.368  7b1f829e-4a99-41bc-9b65-50e39c074751.wav  (sounds most like a mouth pop (z +3.8))
+ 11. z  +2.8  plausible cos 0.362  fe812b20-de69-46e4-9028-35a55c604d7d.wav  (sounds most like a mouth pop (z +3.4))
+ 12. z  +2.3  weak      cos 0.230  d2d7debd-36cd-4a68-9ffa-51126aad9c99.wav  (sounds most like a mouth pop (z +3.5))
+ 13. z  +0.8  no match  cos 0.101  54410e5a-ef30-4884-b74a-a500bbc22c77.wav  (sounds most like a box lid closing (z +3.0))
+ 14. z  +0.4  no match  cos 0.089  58dc81d4-b9b9-4cfb-a1ae-3b79282b534a.wav  (sounds most like a punchy impact hit (z +3.8))

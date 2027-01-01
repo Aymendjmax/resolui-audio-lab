@@ -1,0 +1,16 @@
+Ranked 14 files for 'a soft short airy whoosh'. Best: 99eb6767-2f94-4879-a223-3d0a3053c748.wav (z +4.3, strong), 96814a80-ac40-4c80-94f1-900877bbc001.wav (z +3.9, strong), cb134a30-5cd3-4c0a-bff5-967b2ccaa955.wav (z +3.8, strong). 5 strong, 5 plausible, 1 weak match(es). In a held-out test 'strong' was right 98% of the time, 61% when a close variant (a mouth pop for a cork pop) counts as wrong.
+
+  1. z  +4.3  strong    cos 0.426  99eb6767-2f94-4879-a223-3d0a3053c748.wav  (sounds most like a fast whoosh (z +3.9))
+  2. z  +3.9  strong    cos 0.382  96814a80-ac40-4c80-94f1-900877bbc001.wav  (sounds most like a fast whoosh (z +4.5))
+  3. z  +3.8  strong    cos 0.376  cb134a30-5cd3-4c0a-bff5-967b2ccaa955.wav  (sounds most like a fast whoosh (z +5.1))
+  4. z  +3.2  strong    cos 0.282  416a411f-c8e5-4279-a985-466c19f21794.wav  (sounds most like a fast whoosh (z +4.5))
+  5. z  +3.0  strong    cos 0.281  a8e87f60-537e-4982-ba57-5b755dfbc77e.wav  (sounds most like a fast whoosh (z +4.4))
+  6. z  +2.9  plausible cos 0.197  34ba7605-bc18-4609-909c-87e4dc25bba9.wav  (sounds most like a fast whoosh (z +4.7))
+  7. z  +2.9  plausible cos 0.267  0453066f-9cb0-426e-b51f-539f0b2acabb.wav  (sounds most like a fast whoosh (z +4.5))
+  8. z  +2.9  plausible cos 0.251  f1dc6045-7965-41de-87f8-4731d2583fd2.wav  (sounds most like a stick swung fast through the air (z +4.2))
+  9. z  +2.9  plausible cos 0.233  b7ae7822-8ec5-4a82-b6f8-d539b51caa61.wav  (sounds most like a fast whoosh (z +4.7))
+ 10. z  +2.9  plausible cos 0.251  a22e0411-a633-4117-967a-c8669d594ab2.wav  (sounds most like a stick swung fast through the air (z +4.5))
+ 11. z  +2.3  weak      cos 0.190  7843f159-6886-426c-9d36-85f0d8d775f9.wav  (sounds most like a fast whoosh (z +4.6))
+ 12. z  +1.5  no match  cos 0.107  7941e04f-2922-460b-845c-260ffe1d6778.wav  (sounds most like a quick swipe (z +3.6))
+ 13. z  +1.2  no match  cos 0.015  7150994d-1aa7-47f2-bbad-75eebcce8643.wav  (sounds most like a fast whoosh (z +3.1))
+ 14. z  +0.9  no match  cos 0.052  e22b3692-3dd1-4268-acd3-fe9a9babdb16.wav  (sounds most like a punchy impact hit (z +4.2))

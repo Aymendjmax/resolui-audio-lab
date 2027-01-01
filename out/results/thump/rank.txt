@@ -1,0 +1,16 @@
+Ranked 14 files for 'a soft muffled low thud'. Best: cc26fc29-dc56-4d43-b43f-574c93ecc531.wav (z +2.5, plausible), 6235e08a-1091-42e7-ada5-fe0d901eca4b.wav (z +1.9, no match), d372f8b9-17ef-40ab-bf5e-4fab3d60e056.wav (z +1.8, no match). 0 strong, 1 plausible, 0 weak match(es).
+
+  1. z  +2.5  plausible cos 0.197  cc26fc29-dc56-4d43-b43f-574c93ecc531.wav  (sounds most like a soft air whoosh (z +3.0))
+  2. z  +1.9  no match  cos 0.255  6235e08a-1091-42e7-ada5-fe0d901eca4b.wav  (sounds most like a punchy impact hit (z +2.8))
+  3. z  +1.8  no match  cos 0.163  d372f8b9-17ef-40ab-bf5e-4fab3d60e056.wav  (sounds most like a punchy impact hit (z +3.2))
+  4. z  +1.8  no match  cos 0.151  93a1987b-447e-4104-9814-9fc4eba2f791.wav  (sounds most like a punchy impact hit (z +4.8))
+  5. z  +1.8  no match  cos 0.204  e904fb4d-2b88-481c-80ac-99f8786ee010.wav  (sounds most like a soft air whoosh (z +3.0))
+  6. z  +1.6  no match  cos 0.171  b46feb3e-a119-468a-add3-ef04c61a9254.wav  (sounds most like a punchy impact hit (z +4.6))
+  7. z  +1.6  no match  cos 0.060  11bb7284-9f07-4577-aa32-8695a97750a7.wav  (sounds most like a body falling on the ground (z +4.1))
+  8. z  +1.3  no match  cos 0.134  4771e464-7f8e-400b-8f14-daabcaf193ef.wav  (sounds most like a punchy impact hit (z +4.4))
+  9. z  +1.2  no match  cos -0.005  20a252a1-de58-4b87-9157-d83c6e3416cf.wav  (sounds most like a body falling on the ground (z +3.9))
+ 10. z  +1.1  no match  cos 0.102  6c1b1b5d-a292-479a-b19a-2c11952f4764.wav  (sounds most like a punchy impact hit (z +4.6))
+ 11. z  +0.9  no match  cos -0.036  b1bef194-fc41-4b60-81b0-687da2a2a8f0.wav  (sounds most like a punchy impact hit (z +3.1))
+ 12. z  +0.7  no match  cos -0.058  4bc0ee47-eab4-4cc4-8c8e-13c47cfa3166.wav  (sounds most like a punchy impact hit (z +3.2))
+ 13. z  +0.4  no match  cos 0.017  6d76a53e-c01a-4d80-a328-88b773ce8e7a.wav  (sounds most like a punchy impact hit (z +3.2))
+ 14. z  +0.2  no match  cos -0.113  51d18fca-6bb5-476e-aa36-e267f62e23a8.wav  (sounds most like a door slam (z +3.7))

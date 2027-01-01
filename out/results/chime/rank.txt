@@ -1,0 +1,16 @@
+Ranked 14 files for 'a warm clean single bell chime'. Best: bf1dabbe-64e8-40f9-9329-eadb31f899e9.wav (z +3.0, strong), 435c172f-ff16-4320-987e-48273c402500.wav (z +3.0, strong), 0f92ddad-9fd7-46a3-92b5-10559d941ab4.wav (z +2.8, plausible). 2 strong, 3 plausible, 2 weak match(es). In a held-out test 'strong' was right 98% of the time, 61% when a close variant (a mouth pop for a cork pop) counts as wrong.
+
+  1. z  +3.0  strong    cos 0.292  bf1dabbe-64e8-40f9-9329-eadb31f899e9.wav  (sounds most like a wine glass ring (z +4.0))
+  2. z  +3.0  strong    cos 0.351  435c172f-ff16-4320-987e-48273c402500.wav  (sounds most like a magic sparkle chime (z +3.8))
+  3. z  +2.8  plausible cos 0.300  0f92ddad-9fd7-46a3-92b5-10559d941ab4.wav  (sounds most like a triangle hit (z +4.7))
+  4. z  +2.6  plausible cos 0.290  8397f9af-8f61-4176-a661-df73d5ef5284.wav  (sounds most like a glass ting (z +4.4))
+  5. z  +2.5  plausible cos 0.241  04a7edc3-8492-4025-bd91-fea5a7588420.wav  (sounds most like a glass ting (z +4.5))
+  6. z  +2.3  weak      cos 0.270  cdef9bdc-b9f8-45c9-8088-91a5226a9058.wav  (sounds most like a wine glass ring (z +3.8))
+  7. z  +2.0  weak      cos 0.188  d7c9f453-b7bc-46a7-8902-8e5c73c88980.wav  (sounds most like a success chime (z +4.1))
+  8. z  +1.7  no match  cos 0.180  2e508774-30e5-4c05-903f-79ecfc7383f7.wav  (sounds most like a glass ting (z +3.2))
+  9. z  +1.6  no match  cos 0.174  ce5c42c0-0dea-48ea-98e1-622cf4d2b369.wav  (sounds most like a triangle hit (z +4.2))
+ 10. z  +1.5  no match  cos 0.128  b30c8c3a-e3f7-48a6-99bd-fb1a243874ae.wav  (sounds most like a glass ting (z +4.3))
+ 11. z  +1.3  no match  cos 0.087  51dd2790-763a-435f-83db-50a8c0b7d2bd.wav  (sounds most like a success chime (z +4.1))
+ 12. z  +0.6  no match  cos 0.033  b342d766-b965-4057-98ad-75a23f0a988d.wav  (sounds most like a chat message pop (z +2.7))
+ 13. z  +0.5  no match  cos 0.019  adb6e260-e493-43fd-a56e-8ceb4f477fe2.wav  (sounds most like an alarm clock beeping (z +2.7))
+ 14. z  +0.4  no match  cos 0.008  5878c4ba-8e88-411e-8fc1-f5571395d1ec.wav  (sounds most like a ukulele (z +4.4))

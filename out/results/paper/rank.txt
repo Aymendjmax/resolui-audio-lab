@@ -1,0 +1,14 @@
+Ranked 12 files for 'a sheet of paper sliding'. Best: 05745fd2-cbfe-4677-a67c-348712d7adc7.wav (z +3.5, strong), 224c60fe-feca-4d07-817f-62e68625953b.wav (z +3.4, strong), 72fc49c9-8762-406c-9953-38dc5ef1169a.wav (z +2.7, plausible). 2 strong, 3 plausible, 4 weak match(es). In a held-out test 'strong' was right 98% of the time, 61% when a close variant (a mouth pop for a cork pop) counts as wrong.
+
+  1. z  +3.5  strong    cos 0.394  05745fd2-cbfe-4677-a67c-348712d7adc7.wav  (sounds most like leaves rustling (z +3.1))
+  2. z  +3.4  strong    cos 0.305  224c60fe-feca-4d07-817f-62e68625953b.wav  (sounds most like an apple falling on grass (z +2.8))
+  3. z  +2.7  plausible cos 0.324  72fc49c9-8762-406c-9953-38dc5ef1169a.wav  (sounds most like a quick swipe (z +3.1))
+  4. z  +2.7  plausible cos 0.252  0eb94d99-95d7-469f-8c87-140dd5cf5800.wav  (sounds most like a drawer closing (z +3.7))
+  5. z  +2.7  plausible cos 0.199  bdb09abd-b49e-406d-a97d-3fa0742748a6.wav  (sounds most like a page turning (z +3.6))
+  6. z  +2.4  weak      cos 0.264  7092906e-188e-4593-88b8-882b7e1fd4a1.wav  (sounds most like a spray can hissing (z +3.5))
+  7. z  +2.3  weak      cos 0.305  1776963b-4eca-45c3-bd7b-2295822d7b59.wav  (sounds most like a quick swipe (z +2.8))
+  8. z  +2.3  weak      cos 0.218  ee414c30-0b77-47d4-98b1-39ccc9ea8ffb.wav  (sounds most like a page turning (z +3.5))
+  9. z  +2.3  weak      cos 0.276  2b9f81d3-a050-471c-a249-7ce51bc7c8d2.wav  (sounds most like a quick swipe (z +3.3))
+ 10. z  +1.9  no match  cos 0.166  5f3156ef-9f4d-4a48-8478-d7541bbf98c6.wav  (sounds most like a camera shutter click (z +2.9))
+ 11. z  +1.1  no match  cos 0.094  563eaf4d-9580-460f-ae6b-def4d57a9e46.wav  (sounds most like a punchy impact hit (z +3.1))
+ 12. z  +0.0  no match  cos -0.035  27e4d1ce-2529-4e99-9569-fa324e50a026.wav  (sounds most like a can opening (z +3.1))
