@@ -1,4 +1,10 @@
 [
- {"name":"ui_click","search":"button click","describe":"a soft short user interface click"},
- {"name":"whoosh","search":"whoosh","describe":"a soft fast airy whoosh"}
+ {"name":"whoosh_soft","search":["whoosh","swoosh"],"describe":"a soft short airy whoosh","max_ms":3000},
+ {"name":"whoosh_big","search":["whoosh transition","deep whoosh"],"describe":"a smooth deep whoosh transition","max_ms":5000},
+ {"name":"click","search":["button click","switch click"],"describe":"a soft clean single mechanical click","max_ms":3000},
+ {"name":"pop","search":["pop","bubble pop"],"describe":"a soft mouth pop","max_ms":3000},
+ {"name":"key","search":["keyboard key press","typing single key"],"describe":"a single soft keyboard key press","max_ms":4000},
+ {"name":"paper","search":["paper slide","paper sheet"],"describe":"a sheet of paper sliding","max_ms":4000},
+ {"name":"thump","search":["soft thud","pillow hit"],"describe":"a soft muffled low thud","max_ms":3000},
+ {"name":"chime","search":["chime","glass bell ding"],"describe":"a warm clean single bell chime","max_ms":6000}
 ]

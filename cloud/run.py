@@ -10,14 +10,18 @@ def get(url):
 
 for q in json.load(open("cloud/queries.json")):
     folder = out / q["name"]; folder.mkdir(exist_ok=True)
-    url = "https://api.openverse.org/v1/audio/?" + urllib.parse.urlencode(
-        {"q": q["search"], "license": "cc0", "page_size": 20})
+    found = {}
+    for term in q["search"]:
+        url = "https://api.openverse.org/v1/audio/?" + urllib.parse.urlencode(
+            {"q": term, "license": "cc0", "page_size": 20})
+        for it in json.loads(get(url))["results"]:
+            if it.get("duration") and it["duration"] <= q["max_ms"]:
+                found.setdefault(it["id"], it)
+        time.sleep(4)
     items = []
-    for it in json.loads(get(url))["results"]:
-        if len(items) == 8:
+    for it in list(found.values()):
+        if len(items) == 14:
             break
-        if not it.get("duration") or it["duration"] > 6000:
-            continue
         path = folder / (it["id"] + ".audio")
         try:
             path.write_bytes(get(it["url"]))
