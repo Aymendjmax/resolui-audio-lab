@@ -1,0 +1,45 @@
+name: audio-lab
+on:
+  workflow_dispatch:
+  push:
+    paths: [cloud/**, .github/workflows/audio.yml]
+permissions:
+  contents: read
+jobs:
+  listen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/earshot, key: earshot-models-v1}
+      - run: |
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "earshot[listen] @ git+https://github.com/Leonxlnx/earshot@7a7f7c5c70d4a763a1eca4b3666af7c77e313f97"
+      - run: python cloud/run.py 2>&1 | tee run.log
+        shell: bash
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: results
+          path: |
+            results
+            run.log
+  save:
+    needs: listen
+    if: always()
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: results, path: out}
+      - run: |
+          git config user.name audio-lab
+          git config user.email actions@users.noreply.github.com
+          git add out
+          git commit -m "results [skip ci]" && git push
