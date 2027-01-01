@@ -1,0 +1,28 @@
+name: ears
+on:
+  push:
+    paths: [check/film.mp4, .github/workflows/check.yml]
+permissions: {contents: write}
+jobs:
+  ears:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/earshot, key: earshot-models-v2}
+      - run: |
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "earshot[listen,images] @ git+https://github.com/Leonxlnx/earshot@7a7f7c5c70d4a763a1eca4b3666af7c77e313f97"
+          earshot critique check/film.mp4 > /tmp/critique.txt 2>&1 || true
+          earshot timeline check/film.mp4 --video check/film.mp4 > /tmp/timeline.txt 2>&1 || true
+      - uses: actions/checkout@v4
+        with: {path: pub}
+      - run: |
+          cp /tmp/critique.txt /tmp/timeline.txt pub/check/
+          cd pub && git config user.name ears && git config user.email actions@users.noreply.github.com
+          git add check && git commit -m "ears report [skip ci]" && git push
