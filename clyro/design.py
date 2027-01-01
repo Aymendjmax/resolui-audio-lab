@@ -130,10 +130,10 @@ put(glass(A5, 1.1), 14.15, -13, -.1, .4); put(glass(D6, 1.2), 14.23, -13, .1, .4
 put(gesture(AIR, .65, [(0,0),(.35,1),(1,0)], [(0,3000),(.4,1800),(1,400)], -3), 14.22, -17, [(0,.2),(1,-.8)], .25)  # bar exits
 # 14.75 logo: swell that ends on the reveal, then a soft chord
 rv = shape(filt(tune(GLASS, D5), "lp", 5000), .7, .003, .25)[::-1]
-put(rv, 14.80 - len(rv) / SR, -15, 0, .3)
-sub(14.80, -12, 100, 55, .7); pop(14.80, -12, D5); tap(14.80, -14, -5, 0, 3000)
+put(rv, 14.80 - len(rv) / SR, -18, 0, .3)
+sub(14.80, -15, 100, 55, .7); pop(14.80, -15, D5); tap(14.80, -17, -5, 0, 3000)
 for i, (hz, d) in enumerate([(D4, -13), (A4, -16), (D5, -16), (E5, -19), (Fs5, -18)]):
-    put(glass(hz, 2.5, .012), 14.81 + i * .018, d, (-1) ** i * .18, .5)
+    put(glass(hz, 2.5, .012), 14.81 + i * .018, d - 3.5, (-1) ** i * .18, .5)
 pop(15.72, -20, Fs5, 0, False)                                                                          # signature tag
 
 for ch in range(2):                                      # one room
