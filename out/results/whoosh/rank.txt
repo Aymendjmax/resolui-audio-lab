@@ -1,0 +1,10 @@
+Ranked 8 files for 'a soft fast airy whoosh'. Best: 96814a80-ac40-4c80-94f1-900877bbc001.wav (z +4.3, strong), b7ae7822-8ec5-4a82-b6f8-d539b51caa61.wav (z +3.9, strong), 416a411f-c8e5-4279-a985-466c19f21794.wav (z +3.9, strong). 6 strong, 1 plausible, 0 weak match(es). In a held-out test 'strong' was right 98% of the time, 61% when a close variant (a mouth pop for a cork pop) counts as wrong.
+
+  1. z  +4.3  strong    cos 0.412  96814a80-ac40-4c80-94f1-900877bbc001.wav  (sounds most like a fast whoosh (z +4.5))
+  2. z  +3.9  strong    cos 0.328  b7ae7822-8ec5-4a82-b6f8-d539b51caa61.wav  (sounds most like a fast whoosh (z +4.7))
+  3. z  +3.9  strong    cos 0.344  416a411f-c8e5-4279-a985-466c19f21794.wav  (sounds most like a fast whoosh (z +4.5))
+  4. z  +3.8  strong    cos 0.373  eab8a6e2-0ac8-4615-9e0d-ebde30523783.wav  (sounds most like a fast whoosh (z +4.6))
+  5. z  +3.7  strong    cos 0.352  0453066f-9cb0-426e-b51f-539f0b2acabb.wav  (sounds most like a fast whoosh (z +4.5))
+  6. z  +3.6  strong    cos 0.319  f1dc6045-7965-41de-87f8-4731d2583fd2.wav  (sounds most like a stick swung fast through the air (z +4.2))
+  7. z  +2.9  plausible cos 0.285  86d2b266-79f3-4fa0-97e2-3a49860c8e6d.wav  (sounds most like a deep cinematic whoosh (z +3.4))
+  8. z  +1.8  no match  cos 0.071  7150994d-1aa7-47f2-bbad-75eebcce8643.wav  (sounds most like a fast whoosh (z +3.1))
